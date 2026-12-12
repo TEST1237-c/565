@@ -363,6 +363,7 @@
         }
         .cheat-type-pill.external { background: rgba(6,182,212,.15); border: 1px solid rgba(6,182,212,.3); color: #67e8f9; }
         .cheat-type-pill.internal { background: rgba(249,115,22,.12); border: 1px solid rgba(249,115,22,.28); color: #fdba74; }
+        .cheat-type-pill.spoofer { background: rgba(168,85,247,.15); border: 1px solid rgba(168,85,247,.35); color: #d8b4fe; }
         .cheat-card-body { padding: 1rem 1.1rem 1.1rem; }
         .cheat-card-title { font-family: 'Orbitron', monospace; font-size: .82rem; font-weight: 700; color: #fff; letter-spacing: .04em; margin-bottom: .35rem; }
         .cheat-card-game { font-size: .72rem; color: var(--text3); margin-bottom: .75rem; }
@@ -1041,8 +1042,8 @@ function renderCheatList() {
         const status = cheat.status || 'undetected';
         const color = STATUS_COLOR[status] || '#6b7280';
         const statusLabel = { 'undetected': 'Undetected', 'semi-detected': 'Semi-Detected', 'detected': 'Detected', 'outdated': 'Outdated' }[status] || status;
-        const typeClass = cheat.type === 'external' ? 'external' : 'internal';
-        const typeLabel = cheat.type === 'external' ? 'External' : 'Internal';
+        const typeClass = cheat.type === 'spoofer' ? 'spoofer' : (cheat.type === 'external' ? 'external' : 'internal');
+        const typeLabel = cheat.type === 'spoofer' ? 'Spoofer' : (cheat.type === 'external' ? 'External' : 'Internal');
         const featsHtml = (cheat.features || []).map(f => `<span class="cheat-feat-tag">${escHtml(f)}</span>`).join('');
         html += `
         <div class="cheat-admin-card" style="--card-accent:${color}">
