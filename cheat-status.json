@@ -124,6 +124,18 @@
             "ESP",
             "Unlock",
             "Misc"
-    ]
-  }
+    ],
+    "robrun-spoof": {
+        "status": "undetected",
+        "title": "Y8X RobRun Spoof",
+        "game": "RobRun",
+        "image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4262460/db8e0cf43c9475b96fb9446b4908de79fcb9f619/header.jpg?t=1795595062",
+        "link": "https://gofile.io/d/OdeAhDeI",
+        "type": "internal",
+        "features": [
+            "HWID Spoofer",
+            "Undetected",
+            "Easy Install"
+        ]
+    }
 }
