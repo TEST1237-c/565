@@ -98,6 +98,19 @@
             "UnlockALL"
         ]
     },
+    "combat-master-external": {
+        "status": "undetected",
+        "title": "Y8X Combat Master External",
+        "game": "Combat Master",
+        "image": "https://i.imgur.com/kzX30po.jpeg",
+        "link": "https://gofile.io/d/qKEjCawW",
+        "type": "external",
+        "features": [
+            "Aimbot",
+            "Wallhack",
+            "No Spread"
+        ]
+    },
     "roblox": {
         "status": "undetected",
         "title": "UnlockALL Rivals",
